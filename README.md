@@ -78,3 +78,14 @@ New-Item -ItemType Directory -Path scorers -Force
 curl.exe -fsSL https://huggingface.co/datasets/qwerttyuiiop/FilSwitch/raw/e1a2e42988994557f700a33122e0d99c623555d3/eval_script.py -o scorers/filswitch_eval.py
 .\.venv\Scripts\python.exe score_filswitch.py results\RUN_FOLDER
 ```
+
+## Dataset downloads
+
+Download each dataset into the listed folder. Extract the [Filipino archive](https://storage.googleapis.com/xtreme_translations/FLEURS102/fil_ph.tar.gz) for FLEURS.
+
+- [FilSwitch](https://huggingface.co/datasets/qwerttyuiiop/FilSwitch/tree/e1a2e42988994557f700a33122e0d99c623555d3) in datasets/taglish/FilSwitch/
+- [GigaSpeechBench PHL](https://huggingface.co/datasets/speechcolab/GigaSpeechBench/tree/55ce5222f21f314759f5bfe8212eff34cd730aa2/Low-Resource-Languages/data/PHL/test) in datasets/evaluation/gigaspeechbench-PHL/test/
+- [FLEURS Filipino](https://huggingface.co/datasets/google/fleurs/tree/main/data/fil_ph) in datasets/filipino/fleurs-fil_ph/
+- [Silencio Filipino](https://huggingface.co/datasets/SilencioNetwork/tagalog-filipino-speech/tree/9fd981c7c51c1406b4a6f93bab35bc090b8ab425) in datasets/research-only/silencio-filipino/
+- [Filipino Speech Corpus](https://huggingface.co/datasets/sapinsapin/filipinospeechcorpus/tree/47af9485772e7b9dd68e871adc761b1b6e1a0404) in datasets/research-only/filipinospeechcorpus/
+- [PixelML transcripts](https://huggingface.co/datasets/PixelML/sea-asr-ph-data/tree/fd6147cb97980e12be1199fd0cffab627c7376fd) in datasets/transcripts/sea-asr-ph-data/
